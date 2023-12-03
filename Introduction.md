@@ -1,0 +1,1 @@
+Welcome to the Go Karts Application – your all-in-one solution for managing and monitoring go-kart races! Whether you're a karting enthusiast, a race organizer, or a track manager, this application is designed to streamline the go-kart experience and bring a new level of excitement to the world of kart racing.
